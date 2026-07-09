@@ -66,7 +66,7 @@ try {
 // noticias en el dom
 function mostrarNoticias(filtro = "") {
     const contenedor = document.getElementById('contenedor-noticias');
-   
+
     contenedor.innerHTML = "";
 
     for (let i = 0; i < noticias.length; i++) {
