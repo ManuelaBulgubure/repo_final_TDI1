@@ -29,8 +29,37 @@ let noticias = [
         titulo: "Aumentan un 200% las consultas por ansiedad laboral entre jóvenes",
         descripcion: "Profesionales de la salud mental alertan sobre una 'generación quemada' antes de los 30. Los principales desencadenantes son la sobrecarga laboral, el home office sin límites y el miedo constante a ser reemplazado. 'No es falta de voluntad, es falta de aire', resume una psicóloga especializada.",
         imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQeHcgQjyeO5CIs3XHD-jeO_ZWeB-ymg4CVQ&s"
+    },
+    {
+        titulo: "Rosario se posiciona como el nuevo polo tecnológico de la región",
+        descripcion: "Con la inauguración de un moderno espacio de coworking y aceleradoras de empresas, la ciudad atrae a decenas de startups de software y biotecnología, generando cientos de puestos de trabajo para jóvenes profesionales.",
+        imagen: "https://polotecnologico.net/wp-content/uploads/2025/04/WhatsApp-Image-2025-04-16-at-09.32.52.jpeg"
+    },
+    {
+        titulo: "El Centro Cultural anuncia su grilla de teatro independiente para el invierno",
+        descripcion: "Durante todo el mes de julio, elencos locales y provinciales presentarán obras de drama, comedia y stand-up con entradas populares y promociones para estudiantes, buscando incentivar el consumo de arte regional.",
+        imagen: "https://teatrolacomedia.gob.ar/wp-content/uploads/2023/03/WEB1-1.jpg"
+    },
+    {
+        titulo: "Avanza con éxito el plan de forestación urbana y espacios verdes",
+        descripcion: "Vecinos y voluntarios plantaron más de 300 especies de árboles nativos en plazas y veredas de la ciudad. El proyecto busca mitigar las olas de calor del próximo verano y embellecer los barrios periféricos.",
+        imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn6-D8y0NqOcAbim6RUauOlos_pMt7VKCU_S6wcV9J7A&s=10"
+    },
+    {
+        titulo: "Impulsan créditos accesibles para comercios y emprendedores locales",
+        descripcion: "El Banco Municipal lanzó una nueva línea de financiamiento con tasas bonificadas destinada a la compra de equipamiento y refacción de locales. Buscan reactivar las ventas en los centros comerciales a cielo abierto de los barrios.",
+        imagen: "https://img.magnific.com/foto-gratis/joven-clienta-esta-entregando-al-vendedor-sonriente-su-tarjeta-credito-pagar-sus-materiales-arte-tienda_662251-275.jpg?semt=ais_hybrid&w=740&q=80"
+    },
+    {
+        titulo: "Vuelve la esperada 'Noche de las Colectividades' con sabores de todo el mundo",
+        descripcion: "Este fin de semana los tradicionales clubes de la ciudad ofrecerán platos típicos, danzas tradicionales y ferias de artesanos. Se espera una concurrencia récord gracias al circuito de colectivos gratuitos dispuesto para el evento.",
+        imagen: "https://quedigital.com.ar/web/wp-content/uploads/2023/07/FERIA-DE-LAS-COLECTIVIDADES-1.jpg"
+    },
+    {
+        titulo: "Estudiantes secundarios diseñan una app de reciclaje para escuelas de la provincia",
+        descripcion: "Alumnos de escuelas técnicas ganaron un certamen provincial al crear una aplicación móvil que premia a los colegios que más residuos separen. El proyecto piloto comenzará a implementarse en agosto.",
+        imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGFSFHA1FCmiBEqzBGqMgsGKnsNd6-qVQYMDD4V5uJlxWYxsVJTnCip9I&s=10"
     }
-
 ];
 
 const NEWS_KEY = "noticias";
