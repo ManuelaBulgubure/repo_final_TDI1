@@ -119,10 +119,21 @@ function mostrarNoticias(filtro = "") {
             const desc = document.createElement('p');
             desc.textContent = noticias[i].descripcion;
 
+            // Botón de Favoritos (Usando clase CSS semántica sin estilos en JS)
+            const btnFav = document.createElement('button');
+            btnFav.textContent = "⭐ Guardar";
+            btnFav.classList.add('btn-favorito');
+
+            const noticiaActual = noticias[i];
+            btnFav.addEventListener('click', function() {
+                agregarAFavoritos(noticiaActual.titulo);
+            });
+
             // Agregar todo al card
             card.appendChild(img);
             card.appendChild(titulo);
             card.appendChild(desc);
+            card.appendChild(btnFav);
 
             // Agregar card al contenedor
             contenedor.appendChild(card);
@@ -155,4 +166,56 @@ window.addEventListener('load', function() {
     } else {
         enlaceLogin.textContent = "👩🏻‍💻Loguearse";
     }}}
+});
+
+
+let misFavoritos = JSON.parse(localStorage.getItem('noticiasFavoritas')) || [];
+
+function renderizarFavoritos() {
+    const contenedorFav = document.getElementById('favs-container');
+    if (!contenedorFav) return;
+
+    if (misFavoritos.length === 0) {
+        contenedorFav.innerHTML = `
+            <p class="sin-favoritos">
+                No tenés noticias guardadas.
+            </p>
+        `;
+        return;
+    }
+
+    // Lista semántica y limpia
+    let html = "";
+    misFavoritos.forEach((titulo, index) => {
+        html += `
+            <li class="item-favorito">
+                <strong class="titulo-favorito">${titulo}</strong>
+                <button onclick="eliminarDeFavoritos(${index})" class="btn-eliminar-favorito" aria-label="Eliminar de favoritos">❌</button>
+            </li>
+        `;
+    });
+    
+    contenedorFav.innerHTML = html;
+}
+
+function agregarAFavoritos(tituloNoticia) {
+    if (misFavoritos.includes(tituloNoticia)) {
+        alert("Esta noticia ya está en tus favoritos.");
+        return;
+    }
+    
+    misFavoritos.push(tituloNoticia);
+    localStorage.setItem('noticiasFavoritas', JSON.stringify(misFavoritos));
+    renderizarFavoritos();
+}
+
+function eliminarDeFavoritos(index) {
+    misFavoritos.splice(index, 1);
+    localStorage.setItem('noticiasFavoritas', JSON.stringify(misFavoritos));
+    renderizarFavoritos();
+}
+
+// Escuchador independiente para que dibuje tus favoritos apenas cargue la página
+window.addEventListener('load', function() {
+    renderizarFavoritos();
 });

@@ -83,3 +83,61 @@ footer {
     padding: 1rem 0;
     margin-top: 2rem;
 }
+
+.btn-favorito {
+    margin-top: 15px;
+    padding: 8px 16px;
+    background-color: #ffc107; 
+    color: #121212;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-favorito:hover {
+    background-color: #e0a800; 
+}
+
+
+.btn-eliminar-favorito {
+    background: none;
+    border: none;
+    color: #ff4a4a;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 4px 8px;
+}
+
+.btn-eliminar-favorito:hover {
+    transform: scale(1.2);
+}
+
+#favs-container {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+.item-favorito {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.titulo-favorito {
+    font-size: 13px;
+    color: #fff;
+    font-weight: normal;
+}
+
+.sin-favoritos {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    margin-top: 15px;
+}

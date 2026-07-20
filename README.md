@@ -1,7 +1,10 @@
 # Portal de Noticias - DigitalData
 
 Este es un proyecto de un portal de noticias con panel de administración, cotización del dólar en tiempo real y modo oscuro / modo claro.
+### Nuevas Funcionalidades Complementarias
 
+* **Sistema de Noticias Favoritas**: Permite a los usuarios guardar de manera persistente las noticias de su interés mediante un botón en cada tarjeta.
+* **Catálogo Ampliado**: Se reestructuró la base de datos local para integrar un total de 13 noticias dinámicas con maquetación limpia y semántica HTML5.
 ---
 
 ## Cómo Ejecutar el Proyecto
